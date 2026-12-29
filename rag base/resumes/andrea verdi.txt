@@ -1,0 +1,37 @@
+# CURRICULUM VITAE – ANDREA VERDI
+
+**Professione:** Data Analyst
+
+**Esperienza:** 3 anni
+
+### Profilo
+Analista dati specializzato nell'interpretazione di grandi quantità di informazioni aziendali e nella creazione di report per supportare le decisioni strategiche.
+
+### Competenze tecniche
+- Python
+- SQL
+- Pandas
+- NumPy
+- Power BI
+- Excel
+- Data Visualization
+- Statistics
+- PostgreSQL
+
+### Esperienza lavorativa
+
+**Data Analyst – Data Consulting Italia**
+2023 – 2026
+
+- Analisi di dati aziendali.
+- Creazione di dashboard con Power BI.
+- Elaborazione di dataset utilizzando Pandas.
+- Gestione di database PostgreSQL.
+- Realizzazione di report statistici.
+
+### Formazione
+Laurea in Statistica – Università di Padova (2022)
+
+### Lingue
+Italiano: Madrelingua
+Inglese: B2

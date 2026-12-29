@@ -1,0 +1,37 @@
+# CURRICULUM VITAE – LUCIA BIANCHI
+
+**Professione:** AI Engineer
+
+**Esperienza:** 4 anni
+
+### Profilo
+Specialista in Intelligenza Artificiale e Machine Learning, con esperienza nello sviluppo di sistemi basati su modelli linguistici e nell'elaborazione di dati.
+
+### Competenze tecniche
+- Python
+- Machine Learning
+- Deep Learning
+- LangChain
+- OpenAI API
+- RAG (Retrieval Augmented Generation)
+- Embeddings
+- Vector Databases
+- SQL
+
+### Esperienza lavorativa
+
+**AI Engineer – Future Intelligence Srl**
+2022 – 2026
+
+- Sviluppo di chatbot basati su Large Language Models.
+- Implementazione di sistemi RAG.
+- Creazione di pipeline per embeddings.
+- Integrazione di API OpenAI.
+- Utilizzo di database vettoriali per la ricerca semantica.
+
+### Formazione
+Laurea Magistrale in Intelligenza Artificiale – Università di Milano (2022)
+
+### Lingue
+Italiano: Madrelingua
+Inglese: C1

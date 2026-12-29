@@ -1,0 +1,35 @@
+# CURRICULUM VITAE – MARIO ROSSI
+
+**Professione:** Sviluppatore Full Stack
+
+**Esperienza:** 5 anni
+
+### Profilo
+Sviluppatore software con esperienza nella realizzazione di applicazioni web e nella gestione di database. Abituato a lavorare in team utilizzando metodologie Agile.
+
+### Competenze tecniche
+- Python
+- JavaScript
+- React.js
+- Laravel
+- PHP
+- HTML e CSS
+- MySQL
+- Git
+
+### Esperienza lavorativa
+
+**Full Stack Developer – WebSolutions Srl**
+2021 – 2026
+
+- Sviluppo di applicazioni web con React.js e Laravel.
+- Progettazione e gestione di database MySQL.
+- Integrazione di API REST.
+- Collaborazione con team di sviluppo.
+
+### Formazione
+Laurea in Informatica – Università di Bologna (2020)
+
+### Lingue
+Italiano: Madrelingua
+Inglese: B2
